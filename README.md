@@ -1,7 +1,7 @@
 # resende-g
 Graduando em Direito (UFBA) e tecnólogo em Segurança da Informação.
 
-**Experiência profissional:** qualidade de dados jurídicos e avaliação de IA no Jusbrasil (encerrada).
+**Experiência profissional:** qualidade de dados jurídicos e avaliação de IA.
 
 **Projetos pessoais:**
 - [d-BMO](https://github.com/resende-g/d-BMO): assistente de IA local-first (em desenvolvimento)
