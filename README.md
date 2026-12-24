@@ -5,7 +5,7 @@ Graduando em Direito (UFBA) e tecnólogo em Segurança da Informação.
 
 **Projetos pessoais:**
 - [d-BMO](https://github.com/resende-g/d-BMO): assistente de IA local-first (em desenvolvimento)
-- [Prometeu](https://github.com/resende-g/prometeu): conversor local de PDF para EPUB 3 (em desenvolvimento)
+- [Prometeu](https://github.com/resende-g/prometeu): motor local de conhecimento que transforma PDF, EPUB e DOCX em notas Markdown e num grafo consultável por IAs via MCP, com instalador para Windows ([site](https://resende-g.github.io/prometeu/))
 - [Portal CARB](https://github.com/resende-g/carb): protótipo do portal do Centro Acadêmico Ruy Barbosa
 
 Contato: https://resende-g.github.io/
